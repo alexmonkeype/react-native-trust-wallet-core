@@ -5,7 +5,7 @@ React Native bridge for [Trust Wallet Core](https://github.com/trustwallet/walle
 ## Installation
 
 ```sh
-npm install react-native-trust-wallet-core
+npm install @alexmonkeype/react-native-trust-wallet-core
 ```
 
 ## Android Setup: GitHub Packages Authentication
